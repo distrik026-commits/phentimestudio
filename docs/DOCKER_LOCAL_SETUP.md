@@ -78,7 +78,8 @@ local PostgreSQL, MinIO, and Redis volumes.
 Run the commands above on the development PC and confirm:
 
 - `docker compose config` exits successfully.
-- `docker compose ps` reports PostgreSQL, MinIO, Redis and the app as healthy.
+- `docker compose ps` shows PostgreSQL, MinIO, Redis and the app running; PostgreSQL, Redis and the app should report healthy.
+- The one-shot `minio-init` container exits successfully after creating the bucket.
 - PHENTIME STUDIO responds at `http://localhost:3000/api/status`.
 - MinIO Console opens and the `phentime-media` bucket exists (or the bucket
   name configured in `.env`).
