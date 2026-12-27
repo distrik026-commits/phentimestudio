@@ -1,0 +1,6 @@
+{
+  "name": "PHENTIME AI Content Studio",
+  "description": "Studio editing dan produksi konten video khusus PHENTIME dengan analisis video AI, template otomatis, strategi hook, editor browser, dan riset tren.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
